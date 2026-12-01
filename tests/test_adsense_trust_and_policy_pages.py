@@ -210,7 +210,7 @@ class AdSenseTrustAndPolicyPageTests(unittest.TestCase):
         for url in EXCLUDED_LEGAL_URLS:
             with self.subTest(excluded=url):
                 self.assertNotIn(url, dates)
-        self.assertEqual(dates["https://theomicshub.com/"], "2026-11-20")
+        self.assertEqual(dates["https://theomicshub.com/"], "2026-12-01")
         self.assertEqual(dates["https://theomicshub.com/tutorials.html"], "2026-11-27")
 
 
